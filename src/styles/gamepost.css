@@ -1,0 +1,188 @@
+/* ============================================
+   RED THEME STYLES (Game Post)
+   ============================================ */
+
+/* Red Theme Colors */
+.red-theme {
+  --color-accent-red: #E53935;
+  --color-accent-red-dark: #C62828;
+  --color-accent-red-light: #EF5350;
+  --color-red-bg-start: #FFF5F5;
+  --color-red-bg-mid: #FFEBEE;
+  --color-red-bg-end: #FFCDD2;
+}
+
+/* Red Background Gradient */
+.bg-red-gradient {
+  background: linear-gradient(180deg, #FFF5F5 0%, #FFEBEE 50%, #FFCDD2 100%);
+}
+
+.bg-red-light {
+  background-color: #FFF5F5;
+}
+
+.bg-red-mid {
+  background-color: #FFEBEE;
+}
+
+/* Red Button Variants */
+.btn-red {
+  @apply inline-flex items-center justify-center px-6 py-3 text-xs uppercase tracking-widest font-bold transition rounded-sm cursor-pointer;
+  background-color: #E53935;
+  color: white;
+}
+.btn-red:hover {
+  background-color: #C62828;
+}
+
+.btn-red-outline {
+  @apply inline-flex items-center justify-center px-6 py-3 text-xs uppercase tracking-widest font-bold transition rounded-sm cursor-pointer;
+  background-color: transparent;
+  border: 1px solid #E53935;
+  color: #E53935;
+}
+.btn-red-outline:hover {
+  background-color: #E53935;
+  color: white;
+}
+
+/* Red Card Styles */
+.card-red {
+  @apply bg-white rounded-lg overflow-hidden;
+  border: 2px solid #FFCDD2;
+}
+.card-red:hover {
+  border-color: #E53935;
+}
+
+/* Red Text Colors */
+.text-red-primary {
+  color: #C62828;
+}
+
+.text-red-secondary {
+  color: #E53935;
+}
+
+.text-red-accent {
+  color: #EF5350;
+}
+
+/* Red Tag/Badge */
+.tag-red {
+  @apply inline-flex items-center px-3 py-1 text-xs font-bold uppercase tracking-wider rounded-sm;
+  background-color: rgba(229, 57, 53, 0.1);
+  color: #E53935;
+  border: 1px solid #E53935;
+}
+
+.tag-red-filled {
+  @apply inline-flex items-center px-3 py-1 text-xs font-bold uppercase tracking-wider rounded-sm;
+  background-color: #E53935;
+  color: white;
+}
+
+/* Red CTA Banner */
+.cta-red {
+  background: linear-gradient(135deg, #E53935 0%, #C62828 100%);
+  border-radius: 0.5rem;
+}
+
+/* Red Metadata Card */
+.metadata-card-red {
+  @apply bg-white rounded-lg p-6;
+  border: 1px solid #FFCDD2;
+}
+
+/* Red Table Header */
+.table-header-red {
+  background-color: #E53935;
+  color: white;
+}
+
+/* Red Icon Circle */
+.icon-circle-red {
+  @apply w-12 h-12 rounded-lg flex items-center justify-center;
+  background-color: #FFEBEE;
+  color: #E53935;
+}
+
+/* Red Quote Card */
+.quote-card-red {
+  background-color: #E53935;
+  color: white;
+  border-radius: 0.5rem;
+}
+
+
+@layer components {
+
+  .storyline-section {
+    @apply py-32;
+    background-color: var(--color-red-bg);
+  }
+
+  .storyline-container {
+    @apply max-w-[1440px] mx-auto px-6 lg:px-16 grid lg:grid-cols-2 gap-32 items-start;
+  }
+
+  .storyline-heading {
+    font-size: 3.5rem;
+    font-weight: 900;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+    color: var(--color-accent-red);
+    margin-bottom: 2.5rem;
+  }
+
+  .storyline-paragraph {
+    @apply text-sm leading-7;
+    color: var(--color-text-primary);
+    max-width: 540px;
+  }
+
+  /* Right Metadata Card */
+  .storyline-meta-card {
+    @apply rounded-3xl px-16 py-16;
+    border: 1px solid var(--color-accent-red-light);
+    background: rgba(255,255,255,0.35);
+  }
+
+  .storyline-meta-group {
+    margin-bottom: 3rem;
+  }
+
+  .storyline-meta-label {
+    font-size: 0.7rem;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--color-text-muted);
+    margin-bottom: 0.5rem;
+  }
+
+  .storyline-meta-value {
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: var(--color-text-primary);
+  }
+
+  .storyline-platforms {
+    @apply flex gap-4 text-xl mt-3;
+    color: var(--color-accent-red);
+  }
+
+  .storyline-tags {
+    @apply flex gap-4 mt-8 flex-wrap;
+  }
+
+  .tag-red {
+    padding: 0.35rem 0.75rem;
+    font-size: 0.65rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    border: 1px solid var(--color-accent-red);
+    color: var(--color-accent-red);
+    border-radius: 4px;
+  }
+
+}

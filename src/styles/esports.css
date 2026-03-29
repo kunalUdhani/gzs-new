@@ -1,0 +1,106 @@
+/* ============================================
+   ESPORTS THEME STYLES
+   ============================================ */
+
+/* Esports Green Colors */
+.esports-green {
+  --esports-primary: #66BB6A;
+  --esports-primary-dark: #4CAF50;
+  --esports-primary-light: #A5D6A7;
+  --esports-bg-start: #F1F8E9;
+  --esports-bg-mid: #DCEDC8;
+  --esports-bg-end: #C5E1A5;
+}
+
+/* Esports Background Gradient */
+.bg-esports-gradient {
+  background: linear-gradient(180deg, #F1F8E9 0%, #DCEDC8 50%, #C5E1A5 100%);
+}
+
+.bg-esports-light {
+  background-color: #F1F8E9;
+}
+
+.bg-esports-mid {
+  background-color: #DCEDC8;
+}
+
+/* Esports Button Variants */
+.btn-esports {
+  @apply inline-flex items-center justify-center px-6 py-3 text-xs uppercase tracking-widest font-bold transition rounded-sm cursor-pointer;
+  background-color: #66BB6A;
+  color: white;
+}
+.btn-esports:hover {
+  background-color: #4CAF50;
+}
+
+.btn-esports-outline {
+  @apply inline-flex items-center justify-center px-6 py-3 text-xs uppercase tracking-widest font-bold transition rounded-sm cursor-pointer;
+  background-color: transparent;
+  border: 1px solid #43A047;
+  color: #43A047;
+}
+.btn-esports-outline:hover {
+  background-color: #43A047;
+  color: white;
+}
+
+/* Esports Card Styles */
+.card-esports {
+  @apply bg-white rounded-lg overflow-hidden shadow-sm;
+  border: 2px solid #C8E6C9;
+}
+.card-esports:hover {
+  border-color: #4CAF50;
+}
+
+/* Esports Text Colors */
+.text-esports-primary {
+  color: #1B5E20;
+}
+
+.text-esports-secondary {
+  color: #2E7D32;
+}
+
+.text-esports-accent {
+  color: #4CAF50;
+}
+
+/* Live Badge Animation */
+@keyframes pulse-live {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.5; }
+}
+
+.live-badge {
+  @apply inline-flex items-center gap-1 px-2 py-1 text-xs font-bold uppercase tracking-wider rounded-sm;
+  background-color: #EF4444;
+  color: white;
+  animation: pulse-live 2s ease-in-out infinite;
+}
+
+/* Tournament Card Gradient Overlay */
+.tournament-card-overlay {
+  background: linear-gradient(180deg, transparent 0%, rgba(27, 94, 32, 0.9) 100%);
+}
+
+/* Esports Section Container */
+.esports-container {
+  @apply container mx-auto px-6 lg:px-16;
+}
+
+/* Feature Icon Circle */
+.feature-icon {
+  @apply w-10 h-10 rounded-full flex items-center justify-center text-lg;
+  background-color: #E8F5E9;
+  color: #66BB6A;
+}
+
+/* CTA Section Esports */
+.cta-esports {
+  background: linear-gradient(135deg, #66BB6A 0%, #4CAF50 100%);
+  border-radius: 1rem;
+}
+

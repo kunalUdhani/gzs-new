@@ -1,0 +1,13 @@
+@layer components {
+  .admin-card {
+    @apply bg-white border border-neutral-300 rounded-lg p-8 shadow-sm;
+  }
+
+  .admin-section-title {
+    @apply text-xs tracking-widest uppercase font-semibold text-neutral-500 mb-6;
+  }
+
+  .admin-page-title {
+    @apply text-4xl font-extrabold tracking-wide text-neutral-900 mb-10;
+  }
+}

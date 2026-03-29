@@ -1,0 +1,29 @@
+@import "tailwindcss";
+
+/* Core Site CSS */
+@import "./styles/theme.css";
+@import "./styles/utilities.css";
+
+/* Organised style imports */
+@import "./styles/admin.css";
+@import "./styles/profile.css";
+@import "./styles/blog.css";
+@import "./styles/gamepost.css";
+@import "./styles/esports.css";
+
+@layer base {
+  html {
+    @apply font-inter;
+    font-size: 16px;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    @apply bg-[var(--color-bg-primary)] text-[var(--color-text-primary)];
+  }
+
+  section {
+    @apply py-24;
+  }
+}

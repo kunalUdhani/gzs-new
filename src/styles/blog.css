@@ -1,0 +1,63 @@
+/* LIGHT NAVBAR VERSION */
+.navbar-light {
+  @apply w-full flex items-center justify-between px-container py-6 bg-neutral-200 sticky top-0 z-50;
+}
+
+/* Yellow Button Variant */
+.btn-accent {
+  @apply bg-brand-accent text-text-inverse hover:opacity-90;
+}
+
+/* Blog Page Specific Styles */
+.blog-bg {
+  background-color: #FEF9E7;
+}
+
+/* Yellow Button Variants */
+.btn-yellow {
+  @apply bg-yellow-500 hover:bg-yellow-600 text-white;
+}
+
+.btn-yellow-outline {
+  @apply border border-neutral-800 text-neutral-800 hover:bg-neutral-800 hover:text-white;
+}
+
+/* Scrollbar Hide Utility */
+.scrollbar-hide {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+.scrollbar-hide::-webkit-scrollbar {
+  display: none;
+}
+
+/* Hero Text Styles */
+.hero-title {
+  @apply text-4xl md:text-5xl lg:text-6xl font-black text-white uppercase tracking-wider;
+  text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.5);
+}
+
+.hero-subtitle {
+  @apply text-white/90 text-sm md:text-base;
+  text-shadow: 1px 1px 4px rgba(0, 0, 0, 0.5);
+}
+
+/* Card Hover Effects */
+.card-blog {
+  @apply bg-white rounded-lg overflow-hidden shadow-sm hover:shadow-md transition-shadow duration-300;
+}
+
+/* Section Container */
+.section-container {
+  @apply container mx-auto px-6 lg:px-16;
+}
+
+/* Blog Page Background Colors */
+.bg-cream {
+  background-color: #FEF9E7;
+}
+
+.bg-cream-light {
+  background-color: #FFFDF5;
+}
+
